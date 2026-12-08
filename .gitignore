@@ -1,0 +1,10 @@
+# SQLite database and generated CSV files
+*.db
+users.csv
+transactions.csv
+experiment.csv
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
